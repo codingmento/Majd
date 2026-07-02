@@ -4,6 +4,7 @@ A modern coffee shop website built using HTML, CSS, and JavaScript.
 
 ## 🔗 Live Demo
 Click here to view the website
+https://codingmento.github.io/Majd/
 
 ## 📸 Preview
 
